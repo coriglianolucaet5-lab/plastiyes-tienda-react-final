@@ -34,13 +34,13 @@ Tienda de embalaje sustentable desarrollada como proyecto final del curso de Rea
 
 4. Abrir http://localhost:5173 en el navegador.
 
-##🔐 Usuario de prueba (Administrador)
+## 🔐 Usuario de prueba (Administrador)
 
 Para acceder al panel de Gestión de Productos y Cupones:
 Email: admin@plastiyes.com
 Contraseña: admin123
 
-##📦 Build de producción
+## 📦 Build de producción
 
 npm run build
 npm run preview
