@@ -23,7 +23,7 @@ Tienda de embalaje sustentable desarrollada como proyecto final del curso de Rea
 ## 🚀 Instalación y ejecución local
 
 1. Clonar el repositorio:
-   git clone <URL_DEL_REPO>
+   git clone (https://github.com/coriglianolucaet5-lab/plastiyes-tienda-react-final.git)
    cd proyecto-final
 
 2. Instalar dependencias:
@@ -45,13 +45,13 @@ Contraseña: admin123
 npm run build
 npm run preview
 
-##🌐 Deploy
+## 🌐 Deploy
 
-Desplegado en: <PEGAR_LINK_DE_VERCEL_O_NETLIFY_AQUI>
+Desplegado en: https://plastiyes-tienda-react-final.vercel.app/
 
 
 ---
 
-- `<URL_DEL_REPO>` → la URL de tu repo GitHub
-- `<PEGAR_LINK_DE_VERCEL_O_NETLIFY_AQUI>` → la URL del deploy
+- https://github.com/coriglianolucaet5-lab/plastiyes-tienda-react-final.git → la URL del repo GitHub
+- https://plastiyes-tienda-react-final.vercel.app/ → la URL del deploy
 
